@@ -1,0 +1,25 @@
+{
+  "cols": 9,
+  "rows": 9,
+  "colors": ["blue", "green", "purple", "red", "yellow"],
+  "minGroupSize": 2,
+  "maxMoves": 37,
+  "targetScore": 500,
+  "maxShuffles": 3,
+  "superTileThresholds": {
+    "rocketMin": 5,
+    "radiusBombMin": 7,
+    "fullBoardMin": 9
+  },
+  "superBombRadius": 2,
+  "boosterBombRadius": 2,
+  "initialBoosters": {
+    "teleport": 5,
+    "bomb": 3
+  },
+  "scoring": {
+    "groupBasePoints": 2,
+    "blastTilePoints": 3,
+    "chainBonusPoints": 10
+  }
+}

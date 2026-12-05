@@ -1,0 +1,13 @@
+{
+  "excludeScenes": [],
+  "orientation": {
+    "landscapeLeft": true,
+    "landscapeRight": true,
+    "portrait": true,
+    "upsideDown": false
+  },
+  "packageName": "com.starblast.game",
+  "startScene": "9ade2a33-ad7b-4035-8473-709eb3e1c003",
+  "title": "StarBlast",
+  "webOrientation": "auto"
+}

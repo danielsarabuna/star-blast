@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "CommonJS",
+    "lib": ["ES2017"],
+    "types": [],
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true
+  },
+  "include": [
+    "assets/scripts/common/**/*.ts",
+    "assets/scripts/domain/**/*.ts",
+    "assets/scripts/application/**/*.ts",
+    "assets/scripts/infrastructure/**/*.ts"
+  ]
+}
